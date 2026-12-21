@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171a1d">
+  <title>Downshift | Automotive Parts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">D</span><span>DOWNSHIFT<small>DRIVE YOUR STANDARD</small></span></a>
+  <nav><a href="#shop" data-i18n="shop">Shop</a><a href="#about" data-i18n="about">About</a><a href="#contact" data-i18n="contact">Contact</a></nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="langBtn" aria-label="Change language">عربي</button>
+    <button class="cart-btn" id="cartOpen"><span data-i18n="cart">Cart</span><b id="cartCount">0</b></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span></span><span data-i18n="eyebrow">THE RIGHT PART. THE RIGHT FIT.</span></p>
+      <h1 data-i18n="heroTitle">Find the part.<br><em>Feel the difference.</em></h1>
+      <p class="hero-sub" data-i18n="heroText">Quality automotive parts, from brand-new components to carefully selected imported parts.</p>
+      <a class="primary-btn" href="#shop"><span data-i18n="explore">Explore parts</span> <b>↗</b></a>
+    </div>
+    <div class="hero-art"><div class="hero-ring"></div><div class="hero-label">D/S <span>PERFORMANCE PARTS</span></div><div class="hero-number">01<span> / 04</span></div></div>
+    <div class="hero-bottom"><span>NEW & IMPORTED</span><span>BUILT AROUND YOUR DRIVE</span><span>EST. 2026</span></div>
+  </section>
+
+  <section class="shop-section" id="shop">
+    <div class="section-heading"><div><p class="eyebrow" data-i18n="catalog">THE CATALOG</p><h2 data-i18n="shopParts">Shop parts</h2></div><p data-i18n="catalogText">Browse our selection and find what your car needs.</p></div>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="searchInput" placeholder="Search parts..." data-i18n-placeholder="search"></label>
+      <select id="conditionFilter"><option value="all" data-i18n="allConditions">All conditions</option><option value="new" data-i18n="new">New</option><option value="imported" data-i18n="imported">Imported / Used</option></select>
+      <select id="sortFilter"><option value="newest" data-i18n="newest">Newest</option><option value="price-low" data-i18n="priceLow">Price: low to high</option><option value="price-high" data-i18n="priceHigh">Price: high to low</option></select>
+    </div>
+    <div id="productGrid" class="product-grid"><div class="empty-state">Loading products…</div></div>
+  </section>
+
+  <section class="about-section" id="about"><div class="about-symbol">D/S</div><div><p class="eyebrow" data-i18n="aboutUs">ABOUT DOWNSHIFT</p><h2 data-i18n="aboutTitle">Parts that keep<br>you moving.</h2><p data-i18n="aboutText">A curated destination for automotive parts. We offer new and carefully selected imported components, with clear details and direct communication before every order.</p></div></section>
+
+  <section class="contact-section" id="contact"><div><p class="eyebrow" data-i18n="needHelp">NEED HELP?</p><h2 data-i18n="contactTitle">Let’s find your<br>right part.</h2><p data-i18n="contactText">Not sure about fitment? Send us your question and car details.</p></div><a class="outline-btn" id="formLink" href="#" target="_blank" rel="noopener"><span data-i18n="contactForm">Open contact form</span> ↗</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">D</span><span>DOWNSHIFT<small>DRIVE YOUR STANDARD</small></span></a><span>© 2026 DOWNSHIFT. <span data-i18n="rights">ALL RIGHTS RESERVED.</span></span><a href="#shop" data-i18n="backTop">Back to top ↑</a></footer>
+
+<div class="overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-head"><div><p class="eyebrow" data-i18n="yourSelection">YOUR SELECTION</p><h3 data-i18n="yourCart">Your cart</h3></div><button class="close-btn" id="cartClose">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-bottom"><div class="total-row"><span data-i18n="estimatedTotal">Estimated total</span><strong id="cartTotal">0 EGP</strong></div><p class="small-note" data-i18n="whatsappNote">Your order will be prepared in WhatsApp for confirmation.</p><button class="primary-btn full" id="checkoutBtn"><span data-i18n="completeOrder">Complete order on WhatsApp</span> <b>↗</b></button></div>
+</aside>
+
+<div class="modal" id="productModal"><div class="modal-card"><button class="close-btn modal-close" id="productClose">×</button><div id="productDetail"></div></div></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
