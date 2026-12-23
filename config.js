@@ -4,5 +4,5 @@ window.DOWNSHIFT_CONFIG = {
   SUPABASE_URL: "https://ubqqgofjtqgrrrybcnkx.supabase.co",
   SUPABASE_ANON_KEY: "sb_publishable_NeRHzjaQTG5qKcFMoVM2GQ_NPk9OeFV",
   WHATSAPP_NUMBER: "201501024944",
-  GOOGLE_FORM_URL: "PASTE_YOUR_GOOGLE_FORM_URL"
+  GOOGLE_FORM_URL: "https://forms.gle/VQjj4fTLkycx97VZ8"
 };
